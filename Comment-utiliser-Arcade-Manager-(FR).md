@@ -41,15 +41,16 @@ Ensuite, utiliser ces listes est très simple :
 
 # Créer une liste avec ArcadeItalia
 
-
-**Créer une liste personnalisée**
-
 Si vous souhaitez utiliser une autre version de MAME, ce n'est pas très compliqué :
+
+## Créer une liste personnalisée
 
 * ouvrir http://adb.arcadeitalia.net/lista_mame.php?lang=en
 * ouvrir "additional filters", ligne "version", "to" : choisir la version de son romset à trier puis faire une recherche avec les filtres que vous souhaitez
 * enfin, faites un export : dans "options", "export the results", choisir "Excel (CSV)" ou "Detailed (CSV)".
 * dernière opération car il y a un bug dans ArcadeItalia : supprimer les 2 ou 3 dernières colonnes du CSV.
+
+## Exemples
 
 Si j'ai un romset complet dans un coin, et je veux copier une plus petite sélection :
 - cocher "parents"
@@ -62,11 +63,15 @@ Si j'ai déjà un gros paquet de roms et je veux en supprimer, il vaut mieux fai
 - exporter une liste de "non working"
 - dans l'onglet "input", exporter tout ce qui a "gambling", "keyboard", "mahjong", etc
 
+## Filtres supplémentaires
+
 Ne pas hésiter à fouiller les onglets de la recherche avancée, il y a des tonnes de filtres intéressants :
 - dans l'onglet "driver" on peut filtrer sur les drivers, pour retirer tout ce qui est trop lent par exemple (voir ici les "slow" : https://github.com/cosmo0/arcade-manager-data/blob/master/FILTERS.md )
 - dans l'onglet "input" on peut limiter le nombre de boutons (pratique si on a un bartop à moins de 8 boutons) ou le nombre de joueur (si on cherche des jeux versus)
 - dans l'onglet "video" on peut filtrer sur les jeux verticaux/horizontaux, le nombre d'écrans, la résolution, etc. Parfait si on veut se faire un mini bartop ou une borne verticale par exemple.
 - dans l'onglet "categories" on peut filtrer sur les "best games" (si on ne veut que les meilleurs jeux ou qu'on veut virer les mauvais et moyens)
+
+## Après l'export
 
 Une fois qu'on a la liste avec laquelle on veut travailler, évidemment il vaut mieux la vérifier, d'une part parce que parfois il y a des choses étranges dans l'export, et d'autre part parce qu'on ne veut pas faire d'erreur, surtout si on a appliqué plusieurs filtres.  
 Le mieux c'est de l'ouvrir avec Excel (ou similaire). On peut en profiter pour virer des lignes qui ne nous plaisent pas, individuellement.  
