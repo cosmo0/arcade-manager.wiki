@@ -15,11 +15,16 @@ Gérer ses roms se fait généralement en 2 temps : décider ce qu'on veut faire
 
 Il y a 2 cas de figure fréquents :
 
-* j'ai trop de roms, et j'en veux moins
 * je ne sais pas quels roms récupérer
+* j'ai trop de roms, et j'en veux moins
 
+Le premier cas est facile à traiter : téléchargez une liste "classics" à l'aide de l'outil, puis utilisez la fonction de copie de roms.
 
+Le second cas est plus complexe : il faut déterminer quels types de jeux vous voulez supprimer.  
+Créez-vous (ou récupérez à l'aide de l'outil) une liste de jeux qui ne fonctionnent pas ; une liste de jeux qui utilisent des contrôles que vous n'avez pas (un lightgun, des contrôles analogiques pour votre borne avec un stick arcade, etc) ; une liste de jeux notoirement mauvais ; etc.  
+Utilisez ensuite la fonction de suppression pour retirer tous les éléments de ces listes.
 
+Dans les deux cas, je vous conseille de déplacer votre fullset dans un coin, et d'utiliser plutôt la fonction de copie, quitte à utiliser par la suite la fonction de suppression sur vos copie pour améliorer vos filtres.
 
 ## Etape 1 : gérer ses listes
 
