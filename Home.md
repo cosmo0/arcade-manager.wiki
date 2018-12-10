@@ -1,5 +1,5 @@
 Welcome to the arcade-manager wiki!
 
-[[how-to-use-en|How to use (EN)]]
+[[How to use (EN)|how-to-use-en]]
 
-[[how-to-use-fr|Comment utiliser Arcade Manager (FR)]]
+[[Comment utiliser Arcade Manager (FR)|how-to-use-fr]]
